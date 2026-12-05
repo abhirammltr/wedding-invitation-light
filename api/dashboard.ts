@@ -1,5 +1,7 @@
 import { getSql } from "./_db";
 
+export const config = { runtime: "edge" };
+
 interface RsvpRow {
   created_at: string;
   name: string;
